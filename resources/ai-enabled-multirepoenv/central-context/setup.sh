@@ -53,6 +53,7 @@ echo "Workflow root: $WORKFLOW_ROOT"
 link_or_copy "$ROOT_AI_FILES/AGENTS.md" "$WORKFLOW_ROOT/AGENTS.md"
 
 # 2) yhteiset skillsit juureen
+mkdir -p "$WORKFLOW_ROOT/.agents"
 link_or_copy "$ROOT_AI_FILES/skills" "$WORKFLOW_ROOT/.agents/skills"
 
 # 3) valinnainen: kloonaa repos.json:issa listatut repot workflow-juureen

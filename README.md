@@ -17,6 +17,7 @@ Sovelluskehitystä toteutettu dotnet stackillä
 [dotfiles](https://github.com/ohanhimaki/dotfiles)
 [blog](./blog/)
 [playbook](./playbook/)
+[resources](./resources/)
 
 ---
 
@@ -39,6 +40,13 @@ Sovelluskehitystä toteutettu dotnet stackillä
 - Fabric kehitys ja arkkitehtuuri-suunnittelu
 
 ## Nostoja projekteistani
+
+### Agentic engineering
+
+[Agentic engineering -playbook](playbook/agentic-engineering/README.md) kokoaa
+kehittäjille perusteet, prosessit, kontekstin, tehtävämuistin, skillsit, laadun ja
+asteittaisen käyttöönoton. [Käytännön resurssit](resources/agentic-engineering/README.md)
+sisältävät pohjia ja läpivietyjä esimerkkejä.
 
 ### Fabric - arkkitehtuurin-suunnittelu ja kehitys
 

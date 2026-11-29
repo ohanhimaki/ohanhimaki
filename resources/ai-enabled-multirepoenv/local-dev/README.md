@@ -1,5 +1,18 @@
 # local-dev
 
-Tässä kansiossa kehittäjä voi käsitellä lyhyen lifecyclen asioita, esim: Ilmoitus bugista tai tietoa päivän logeista. Voidaan myös tehdä toimintasuunnitelmaa ja ai voi tänne koostaa taskin läpiviennin ohjeita.
+Kehittäjäkohtainen työtila lyhyen elinkaaren tiedolle: tehtävämuistit, anonymisoidut
+lokihavainnot, suunnitelmat ja cross-repo-muutoksen yhteinen tila.
 
-Kansio on kehittäjäkohtainen, eikä sen kanssa ole välttämätöntä käyttää gittiä, eikä git remotea.
+Kansiolla ei tarvitse olla Git-remotea. Jos tehtävä vaatii tiimin handoffin tai
+audit trailin, käytä tiimin yhteistä, käyttöoikeuksiltaan sopivaa repositorya tai
+tikettijärjestelmää.
+
+## Säännöt
+
+- Älä tallenna salaisuuksia, henkilötietoa tai luottamuksellista asiakasdataa.
+- Pidä yksi tehtävä hakemistossa `tasks/<id>/`.
+- Linkitä repo-kohtaisiin brancheihin ja PR:iin; älä kopioi niiden koko sisältöä.
+- Konsolidoi pysyvä tieto tehtävän lopussa dokumentaatioon, testiin tai skilliin.
+- Arkistoi tai poista tehtävämuisti sovitun retention mukaan.
+
+Katso [tasks-hakemiston ohje](tasks/README.md).

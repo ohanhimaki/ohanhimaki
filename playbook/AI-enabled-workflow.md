@@ -40,5 +40,18 @@ Skillsit voi ajatella valmiina prompteina ai-työkalulle. Niitä voidaan toteutt
 
 Tarkemmat formaatit ja tallennuspolut projektikohtaisille skillseille voivat vaihdella käytettävän työkalun mukaan, mutta `/.agents/skills/<skillname>/SKILL.md` on yksi malli jota monet työkalut tukee. 
 
+Polku ei ole kaikkien agenttityökalujen yhteinen standardi. Käytetyn harnessin
+discovery- ja precedence-säännöt pitää tarkistaa. Yleiset henkilökohtaiset
+tuotantoskillsit ylläpidetään
+[dotfiles-repossa](https://github.com/ohanhimaki/dotfiles), jotta niistä ei synny
+useita eri versioita.
+
+## Jatka tästä
+
+Laajempi oppimateriaali löytyy [agentic engineering -kokonaisuudesta](agentic-engineering/README.md).
+Se käsittelee muun muassa kehitysprosessia, tehtävämuistia, harness-riippumattomuutta,
+guardraileja ja asteittaista käyttöönottoa. Käytännön pohjat löytyvät
+[resources/agentic-engineering/](../resources/agentic-engineering/README.md)-kansiosta.
+
 
 

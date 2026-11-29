@@ -60,4 +60,4 @@ Pipeline kopioi taulut ja nimet sellaisenaan bronzeen.
 
 - [ADO #5944 – Finance-domain käyttöönotto](https://dev.azure.com/contoso/finance/_workitems/edit/5944)
 - [Standard: Taulujen nimeäminen](../../central/standards/EXAMPLE-taulujen-nimeaminen.md)
-- [Finance bronze README](../../../finance-workspace-repo/bronze/README.md)
+- `finance-workspace-repo/bronze/README.md` (esimerkin ulkopuolinen fiktiivinen repo)

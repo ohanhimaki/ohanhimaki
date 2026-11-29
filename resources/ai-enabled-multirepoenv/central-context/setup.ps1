@@ -18,7 +18,7 @@
 
     Skripti luo symlinkit workflow-juureen (yksi taso central-context:in yläpuolella):
         aidrivenworkflow/AGENTS.md      -> central-context/root-ai-files/AGENTS.md
-        aidrivenworkflow/skills          -> central-context/root-ai-files/skills
+        aidrivenworkflow/.agents/skills  -> central-context/root-ai-files/skills
 
     Symlinkin luonti vaatii Windowsilla joko admin-oikeudet tai Developer Mode päällä.
     Helpoin tapa: aja skripti "sudo pwsh -File ./setup.ps1" (Windows 11:n sisäänrakennettu
@@ -52,6 +52,11 @@ function New-SymlinkOrCopy {
         [string]$TargetPath
     )
 
+    $targetParent = Split-Path -Parent $TargetPath
+    if (-not (Test-Path -LiteralPath $targetParent)) {
+        New-Item -ItemType Directory -Path $targetParent | Out-Null
+    }
+
     if (Test-Path $TargetPath) {
         if (-not $Force) {
             Write-Warning "Skip: '$TargetPath' on jo olemassa. Käytä -Force ylikirjoittaaksesi."
@@ -83,7 +88,7 @@ New-SymlinkOrCopy `
 # 2) yhteiset skillsit juureen
 New-SymlinkOrCopy `
     -SourcePath (Join-Path $RootAiFiles "skills") `
-    -TargetPath (Join-Path $WorkflowRoot "skills")
+    -TargetPath (Join-Path $WorkflowRoot ".agents\skills")
 
 # 3) valinnainen: kloonaa repos.json:issa listatut repot workflow-juureen
 if ($CloneRepos) {

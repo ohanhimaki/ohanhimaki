@@ -58,11 +58,16 @@ Yazi, zoxide, rg, fzf, bat , eza
 
 Chrome, Edge, eri use caset
 
-# AI 
+# AI
 
-## Gemini
+- [AI-enabled workflow](AI-enabled-workflow.md) — tiivis lähtökohta koneellisesti
+  luettavalle kehitysympäristölle.
+- [Agentic engineering](agentic-engineering/README.md) — oppimispolku käsitteistä,
+  prosesseista, kontekstista, skilleistä, laadusta ja käyttöönotosta.
+- [LikeC4](likec4.md) — arkkitehtuuri koodina ihmisten ja agenttien kontekstiksi.
 
-## Github copilot 
+Työkalukohtaiset kokemukset, kuten Gemini ja GitHub Copilot, voidaan kuvata erikseen.
+Agentic engineering -materiaalin ydinkäsitteet pyritään pitämään vendoririippumattomina.
 
 # Git 
 

@@ -12,9 +12,10 @@ central-context/
 ├── setup.ps1            # Windows/PowerShell setup-skripti
 ├── setup.sh             # Linux/macOS/bash setup-skripti
 ├── repos.json           # valinnainen lista kloonattavista repoista (name + url)
+├── docs/                # yhteinen domain-, teknologia- ja arkkitehtuurikonteksti
 └── root-ai-files/
     ├── AGENTS.md         # symlinkataan aidrivenworkflow/AGENTS.md
-    └── skills/           # symlinkataan aidrivenworkflow/skills/
+    └── skills/           # symlinkataan aidrivenworkflow/.agents/skills/
         ├── best-practices/
         │   └── SKILL.md
         └── definition-of-done-and-next-steps/
@@ -54,3 +55,6 @@ sudo pwsh -File ./setup.ps1 -Force
   central-context on aina oltava suoraan `aidrivenworkflow/`-juuren alla.
 - **repos.json** on esimerkki — muokkaa oman tiimin repoilla, tai jätä `-CloneRepos`/`--clone`
   pois jos repot kloonataan jotain muuta kautta.
+- **Skill-polku** `.agents/skills/` on tämän esimerkin kanoninen polku, ei lupaus
+  kaikkien harnessien automaattisesta discoverystä. Lisää tarvittaessa
+  harness-kohtainen symlink bootstrapiin.

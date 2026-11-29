@@ -72,7 +72,8 @@ Käytetään aina kun lähde on batch-pohjainen (ei reaaliaikainen).
 Jos projekti poikkeaa tästä referenssiarkkitehtuurista, dokumentoi syy:
 `project/deviations/`-kansioon.
 
-Hyväksytty poikkeus: [DEV-001 – Sales-domain käyttää streaming-ingestointia tilausdatalle](../../project/deviations/EXAMPLE-DEV-001-sales-streaming.md)
+Hyväksytty esimerkkipoikkeus: `DEV-001 – Sales-domain käyttää streaming-ingestointia tilausdatalle`.
+Tiedostoa ei ole toteutettu tähän rajattuun esimerkkikokoelmaan.
 
 ## Viitteet
 

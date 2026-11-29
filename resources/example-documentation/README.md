@@ -72,3 +72,14 @@ Code
 + Operational knowledge
 = yksi versionhallittava, AI-readable kokonaisuus
 ```
+
+## Järjestelmädokumentaatio ja työdokumentaatio
+
+Tämä kansio näyttää pääasiassa pitkäikäistä, järjestelmää kuvaavaa dokumentaatiota.
+Yksittäisen muutoksen speksi, checklist, worklog ja validointitulokset ovat
+työdokumentaatiota. Niitä ei pidä sekoittaa pysyviin standardeihin tai runbookeihin.
+
+Tehtävän valmistuessa hyödylliset havainnot konsolidoidaan oikeaan pysyvään paikkaan:
+esimerkiksi regressio testiksi, arkkitehtuuripäätös ADR:ksi ja operatiivinen havainto
+runbookiin. Tehtävämuistin malli ja pohjat löytyvät
+[agentic engineering -resursseista](../agentic-engineering/README.md).

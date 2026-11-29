@@ -16,16 +16,21 @@ domain-kontekstilleen — tämä tiedosto kuvaa vain koko ympäristöä koskevat
 - Ennen muutosten tekoa toiseen repoon, tarkista sen oma AGENTS.md/README kontekstiksi.
 - Cross-repo-muutokset (esim. rajapintamuutos, joka koskee montaa repoa): kuvaa muutos
   ensin `local-dev/tasks/`-kansioon ennen toteutusta.
-- Käytä yhteisiä skillsejä `skills/`-kansiosta (symlinkattu `root-ai-files/skills/`) aina
+- Käytä yhteisiä skillsejä `.agents/skills/`-kansiosta (symlinkattu `root-ai-files/skills/`) aina
   kun tehtävä osuu niiden kuvaukseen.
 
 ## Skillsit
 
-- `skills/best-practices.md` — koodaus- ja arkkitehtuurikäytänteet koko ympäristölle.
-- `skills/definition-of-done-and-next-steps.md` — milloin tehtävä on valmis ja miten
+- `.agents/skills/best-practices/SKILL.md` — koodaus- ja arkkitehtuurikäytänteet koko ympäristölle.
+- `.agents/skills/definition-of-done-and-next-steps/SKILL.md` — milloin tehtävä on valmis ja miten
   raportoidaan seuraavat askeleet.
 
 ## Ympäristön rakenne
 
 Katso `central-context/README.md` täydelliselle kansiorakenteen kuvaukselle ja
 `central-context/setup.ps1` / `setup.sh` ympäristön alustusohjeille.
+
+Yhteinen domain-, teknologia- ja arkkitehtuurikonteksti löytyy
+`central-context/docs/`-kansiosta. Lataa vain tehtävälle relevantit osat. Repo-kohtainen
+ohje on yhteistä ohjetta tarkempi omassa repossaan, elleivät turvallisuus- tai
+asiakassäännöt nimenomaisesti sano muuta.
