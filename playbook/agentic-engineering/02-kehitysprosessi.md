@@ -92,6 +92,12 @@ Tässä repossa kuvataan niiden vastuut ja yhteistoiminta.
 
 ## Palautteen luokittelu
 
+Alla on yksi esimerkki omilla skilleilläni. Jos katselmoinnissa löytyy virhe,
+palaan toteutukseen. Jos käyttäjä muuttaa tavoitetta, tarkistan ensin speksin
+ja tehtäväjaon. Puuttuva päätös vie takaisin haastatteluun.
+
+![Toteutusvirhe palautuu toteutukseen, uusi vaatimus määrittelyyn.](../../resources/agentic-engineering/images/loopit.svg)
+
 | Havainto | Merkitys | Toimenpide |
 | --- | --- | --- |
 | Toteutusvirhe | Toteutus ei vastaa hyväksyttyä speksiä | Korjaa delivery-loopissa, lisää testi tarvittaessa |

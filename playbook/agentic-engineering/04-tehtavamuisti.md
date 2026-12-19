@@ -79,6 +79,23 @@ Kun tehtävämuisti otetaan käyttöön, sen tyypillinen elinkaari on:
 
 ## Muistin konsolidointi
 
+![Kolme kehittäjää ylläpitää yhden muutoksen tilaa.](../../resources/agentic-engineering/images/muutos.svg)
+
+Yksi tapa toteuttaa tehtävämuisti on [muutosdokumentti](../../resources/agentic-engineering/templates/MUUTOS.md).
+Sen ensimmäinen näkymä vastaa kysymykseen: mitä voin tehdä nyt ja mihin päätökseen
+se perustuu? Kokeile sulkea keskustelu ja anna työ toiselle kehittäjälle.
+Jos hänen täytyy kysyä, kumpi kahdesta rajauksesta hyväksyttiin, tallenna
+puuttuva päätös ja peruste. Keskustelun kopioiminen siirtäisi saman tulkintatyön hänelle.
+
+Yksi tiedosto sopii hyvin peräkkäiseen työhön. Rinnakkain toimivat kehittäjät
+voivat päivittää omia tehtäväosioitaan ja sopia, kuka kokoaa yhteisen tilannekuvan.
+Jos Jira omistaa tilan, säilytä tiedostossa tunniste ja jatko-ohje. Kahden
+tilaluettelon ylläpito tuottaa helposti ristiriitaisia vastauksia.
+
+Viimeistelyssä testaa, voiko ylläpitäjä toimia lukematta muutoshistoriaa.
+Päivitä käyttöohjeet, sopimukset ja päätökset ennen arkistointia. Poisto sopii
+vain sovittuun käytäntöön, jossa tarvittava historia todella säilyy muualla.
+
 Tehtävän aikana löytynyt tieto siirtyy pysyvään muotoon, jos sillä on arvoa seuraavalle
 tehtävälle:
 

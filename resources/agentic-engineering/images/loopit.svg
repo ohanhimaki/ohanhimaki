@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="825" viewBox="0 0 1160 825" role="img">
+<title>Miten tarve muuttuu toimivaksi ominaisuudeksi?</title>
+<rect width="1160" height="825" fill="#ffffff"/>
+<text x="50" y="40.78" fill="#1759a2" font-family="Arial,sans-serif" font-size="17" text-anchor="start">01   /   MÄÄRITTELY JA TOIMITUS</text>
+<text x="50" y="93.56" fill="#172c46" font-family="Arial,sans-serif" font-size="34" text-anchor="start">Miten tarve muuttuu toimivaksi ominaisuudeksi?</text>
+<text x="50" y="149.14" fill="#1759a2" font-family="Arial,sans-serif" font-size="21" text-anchor="start">01   Määrittely</text>
+<text x="390" y="157.46" fill="#ad450e" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Päätös puuttuu</text>
+<polyline points="580,210 580,175 200,175 200,210" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M207.0 197.0 L200 210 L193.0 197.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<rect x="50.0" y="218.0" width="300" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="200" y="260.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">grill-me-ohan</text>
+<text x="200" y="294.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Tavoite ja rajaus</text>
+<rect x="430.0" y="218.0" width="300" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="580" y="260.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">to-spec-ohan</text>
+<text x="580" y="294.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Hyväksymiskriteerit</text>
+<rect x="810.0" y="218.0" width="300" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="960" y="260.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">to-tickets-ohan</text>
+<text x="960" y="294.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Tehtävät ja riippuvuudet</text>
+<polyline points="356,270 424,270" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M411.0 263.0 L424 270 L411.0 277.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="736,270 804,270" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M791.0 263.0 L804 270 L791.0 277.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="960,330 960,478" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M967.0 465.0 L960 478 L953.0 465.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<text x="842" y="407.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Tehtävä valittu</text>
+<polyline points="580,478 580,330" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M573.0 343.0 L580 330 L587.0 343.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="474" y="407.46" fill="#ad450e" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Vaatimus muuttui</text>
+<text x="50" y="443.14" fill="#00695b" font-family="Arial,sans-serif" font-size="21" text-anchor="start">02   Toimitus</text>
+<rect x="810.0" y="486.0" width="300" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="960" y="528.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">implement-ohan</text>
+<text x="960" y="562.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Koodi, testit ja ohjeet</text>
+<rect x="430.0" y="486.0" width="300" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="580" y="528.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">code-review-ohan</text>
+<text x="580" y="562.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Tarkista tulos ja riskit</text>
+<rect x="50.0" y="486.0" width="300" height="104" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="200" y="528.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">finalize-ohan</text>
+<text x="200" y="562.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Varmista koko muutos</text>
+<polyline points="424,538 356,538" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M369.0 545.0 L356 538 L369.0 531.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="804,538 736,538" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M749.0 545.0 L736 538 L749.0 531.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="580,598 580,636 960,636 960,598" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M953.0 611.0 L960 598 L967.0 611.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="770" y="671.8" fill="#ad450e" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">Virhe tai seuraava tehtävä</text>
+<rect x="46" y="719" width="1068" height="88" rx="16" stroke="transparent" fill="#f1f5fa" stroke-width="2"/>
+<text x="70" y="751.12" fill="#1759a2" font-family="Arial,sans-serif" font-size="18" text-anchor="start">VALMIS VASTA KUN</text>
+<text x="70" y="786.14" fill="#172c46" font-family="Arial,sans-serif" font-size="21" text-anchor="start">Sovitut kriteerit täyttyvät, tarkistuksista on näyttö ja pysyvät ohjeet ovat ajan tasalla.</text>
+</svg>

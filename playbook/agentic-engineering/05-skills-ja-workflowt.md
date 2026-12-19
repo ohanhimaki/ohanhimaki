@@ -67,6 +67,17 @@ Esimerkkivastuut:
 
 ## Missä skill kuuluu ylläpitää
 
+Erota neljä kysymystä: mitä skill määrittelee, löytääkö työkalu sen,
+latautuuko se pyydettäessä ja pystyykö toinen skill käyttämään sitä?
+Jos vain ihminen voi käynnistää katselmoinnin, orkestroija joutuu pysähtymään
+siihen. Jos katselmoinnin voi ladata agentti, se ei silti saa julkaista kommentteja
+ilman valtuutusta. Nimen näkeminen vastauksessa ei todista latausta.
+
+Tiimi voi kopioida tarvittavat kyvykkyydet omaan nimiavaruuteensa. Tarkista
+myös sisäiset kutsut, pohjat ja käyttöehdot. Kokeile projektia ympäristössä,
+johon henkilökohtaisia skillejä ei ole asennettu. Itsenäisen kopion ylläpidosta
+vastaa tiimi. [Esimerkki projektin ohjeesta](../../resources/agentic-engineering/templates/PROSESSI.md).
+
 | Taso | Sisältö | Esimerkki |
 | --- | --- | --- |
 | Yleinen | Teknologiasta ja organisaatiosta riippumaton prosessi | `to-spec` |

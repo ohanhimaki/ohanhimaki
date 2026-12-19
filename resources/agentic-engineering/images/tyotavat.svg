@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="966" viewBox="0 0 1160 966" role="img">
+<title>Samat skillit, eri vastuu seuraavasta askeleesta</title>
+<rect width="1160" height="966" fill="#ffffff"/>
+<text x="50" y="40.78" fill="#1759a2" font-family="Arial,sans-serif" font-size="17" text-anchor="start">02   /   TYÖNJAKO</text>
+<text x="50" y="93.56" fill="#172c46" font-family="Arial,sans-serif" font-size="34" text-anchor="start">Samat skillit, eri vastuu seuraavasta askeleesta</text>
+<rect x="335.0" y="124.0" width="490" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="580" y="166.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">grill-me-ohan</text>
+<text x="580" y="200.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Vahvistan tavoitteen ja rajat.</text>
+<polyline points="450,235 450,252 294,252 294,302" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M301.0 289.0 L294 302 L287.0 289.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="710,235 710,252 866,252 866,302" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M873.0 289.0 L866 302 L859.0 289.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="77.5" y="308.0" width="433" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="294" y="350.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">Ohjaan itse</text>
+<text x="294" y="384.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Käynnistän vaiheen kerrallaan.</text>
+<rect x="649.5" y="308.0" width="433" height="104" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="866" y="350.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">orchestrate-ohan</text>
+<text x="866" y="384.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Delegoin sovitun kokonaisuuden.</text>
+<polyline points="294,418 294,462" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M301.0 449.0 L294 462 L287.0 449.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="77.5" y="468.0" width="433" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="294" y="510.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">to-spec-ohan  →  to-tickets-ohan</text>
+<text x="294" y="544.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Hyväksyn speksin ja sitten tehtäväjaon.</text>
+<polyline points="294,578 294,625" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M301.0 612.0 L294 625 L287.0 612.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="77.5" y="632.0" width="433" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="294" y="674.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">implement-ohan  →  code-review-ohan</text>
+<text x="294" y="708.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Päätän, milloin katselmoidaan.</text>
+<polyline points="518,684 554,684 554,520 518,520" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M531.0 527.0 L518 520 L531.0 513.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="304" y="780.46" fill="#ad450e" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Uusi vaatimus? Palaa määrittelyyn.</text>
+<polyline points="110,744 110,812 580,812 580,850" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M587.0 837.0 L580 850 L573.0 837.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="866,418 866,462" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M873.0 449.0 L866 462 L859.0 449.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="649.5" y="468.0" width="433" height="104" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="866" y="510.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">to-spec-ohan  →  to-tickets-ohan</text>
+<text x="866" y="544.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Orkestroija tarkistaa rajauksen.</text>
+<polyline points="866,578 866,625" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M873.0 612.0 L866 625 L859.0 612.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="649.5" y="632.0" width="433" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="866" y="674.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">implement-ohan  →  code-review-ohan</text>
+<text x="866" y="708.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Orkestroija pyytää tarkistuksen.</text>
+<polyline points="1090,684 1126,684 1126,520 1090,520" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M1103.0 527.0 L1090 520 L1103.0 513.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="876" y="780.46" fill="#ad450e" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Uusi vaatimus? Palaa määrittelyyn.</text>
+<polyline points="682,744 682,812 580,812 580,850" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M587.0 837.0 L580 850 L573.0 837.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="46" y="860" width="1068" height="88" rx="16" stroke="transparent" fill="#f1f5fa" stroke-width="2"/>
+<text x="70" y="892.12" fill="#1759a2" font-family="Arial,sans-serif" font-size="18" text-anchor="start">KUN KOKONAISUUS ON TARKISTETTU</text>
+<text x="70" y="927.14" fill="#172c46" font-family="Arial,sans-serif" font-size="21" text-anchor="start">finalize-ohan kokoaa näytön ja käynnistää retron. Uusi tuotepäätös kuuluu aina ihmiselle.</text>
+</svg>

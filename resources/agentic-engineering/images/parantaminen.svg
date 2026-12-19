@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="804" viewBox="0 0 1160 804" role="img">
+<title>Miten yhden muutoksen opit auttavat seuraavaa?</title>
+<rect width="1160" height="804" fill="#ffffff"/>
+<text x="50" y="40.78" fill="#1759a2" font-family="Arial,sans-serif" font-size="17" text-anchor="start">04   /   JATKUVA PARANTAMINEN</text>
+<text x="50" y="93.56" fill="#172c46" font-family="Arial,sans-serif" font-size="34" text-anchor="start">Miten yhden muutoksen opit auttavat seuraavaa?</text>
+<rect x="70.0" y="152.0" width="430" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="285" y="194.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">finalize-ohan</text>
+<text x="285" y="228.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Kokoa muutoksen tarkistusnäyttö.</text>
+<rect x="660.0" y="152.0" width="430" height="104" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="875" y="194.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">retro-ohan</text>
+<text x="875" y="228.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Miksi testikomentoa piti etsiä?</text>
+<polyline points="508,204 652,204" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M639.0 197.0 L652 204 L639.0 211.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="875,264 875,343" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M882.0 330.0 L875 343 L868.0 330.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="660.0" y="351.0" width="430" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="875" y="393.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">context-doctor-ohan</text>
+<text x="875" y="427.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Tarkista ohjeen ja CI:n ero.</text>
+<text x="792" y="307.46" fill="#1759a2" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Pyydä arvio</text>
+<rect x="70.0" y="351.0" width="430" height="104" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="285" y="393.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">implement-ohan</text>
+<text x="285" y="427.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Korjaa vanhentunut testikomento.</text>
+<polyline points="652,403 508,403" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M521.0 410.0 L508 403 L521.0 396.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<text x="580" y="379.12" fill="#172c46" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Sovi korjaus</text>
+<polyline points="285,463 285,544" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M292.0 531.0 L285 544 L278.0 531.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="70.0" y="552.0" width="430" height="104" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="285" y="594.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">Uusi sessio</text>
+<text x="285" y="628.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Löytyykö oikea komento heti?</text>
+<polyline points="508,604 652,604" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M639.0 597.0 L652 604 L639.0 611.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="660.0" y="552.0" width="430" height="104" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="875" y="594.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">Seuraava muutos</text>
+<text x="875" y="628.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">Kehittäjä voi ajaa testit suoraan.</text>
+<text x="580" y="586.12" fill="#00695b" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Kyllä</text>
+<polyline points="63,604 28,604 28,403 63,403" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M50.0 396.0 L63 403 L50.0 410.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="124" y="509.12" fill="#ad450e" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Ei → tarkenna</text>
+<polyline points="1098,604 1133,604 1133,120 285,120 285,144" fill="none" stroke="#00695b" stroke-width="3" stroke-linejoin="round"/>
+<path d="M292.0 131.0 L285 144 L278.0 131.0" stroke="#00695b" fill="none" stroke-width="3"/>
+<rect x="46" y="698" width="1068" height="88" rx="16" stroke="transparent" fill="#f1f5fa" stroke-width="2"/>
+<text x="70" y="730.12" fill="#1759a2" font-family="Arial,sans-serif" font-size="18" text-anchor="start">RETRO EHDOTTAA, IHMINEN PÄÄTTÄÄ</text>
+<text x="70" y="765.14" fill="#172c46" font-family="Arial,sans-serif" font-size="21" text-anchor="start">Parannus on todennettu vasta, kun uusi tekijä löytää komennon ja saa tarkistuksen ajettua.</text>
+</svg>

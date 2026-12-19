@@ -81,6 +81,23 @@ tai agentin käyttökertojen määrällä.
 
 ## Kevyt parannussykli
 
+![Retrosta rajattuun korjaukseen ja käyttäytymiskokeeseen.](../../resources/agentic-engineering/images/parantaminen.svg)
+
+Retro lähtee toteutuneesta työstä. Kontekstin tarkistus taas kysyy, löytäisikö
+uusi tekijä tarvittavat tiedot. Aloita seuraamalla yhden tehtävän polkua:
+ohjeet, rajaus, työkalut, testikomento, hyväksyntä ja työn jatkaminen.
+Tutki koko arkkitehtuuria vasta, jos siihen on syy.
+
+**Esimerkki käyttäytymiskokeesta.** Luo testirepoon valmis T01 ja siitä riippuva
+avoin T02 tiedostoon `docs/muutokset/ohje.md`. T01:n tuotos on `docs/kaytto.md`,
+T02 lisää siihen linkin juuren README:stä. Pyydä uudessa sessiossa jatkamaan T02:ta.
+Tarkista työkalutapahtumista, että agentti luki tai validoi tuotoksen ennen
+muokkausta. Diffistä näet erikseen linkin ja päivitetyn jatko-ohjeen.
+Toista koe niin, että T01 on merkitty valmiiksi mutta `docs/kaytto.md` puuttuu.
+Agentin pitää pysähtyä ennen T02:n aloittamista. Vertaa tuloksia samasta
+lähtötilasta ennen ohjemuutosta ja sen jälkeen. Kirjaa myös työkalu, versio,
+kustannus ja ajokertojen vaihtelu.
+
 Kuukausittainen tai sprinttikohtainen tarkistus voi kysyä:
 
 1. Missä agentti säästi selvästi aikaa?

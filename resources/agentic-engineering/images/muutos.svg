@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="842" viewBox="0 0 1160 842" role="img">
+<title>CSV-vienti: mitä seuraava kehittäjä saa käteensä?</title>
+<rect width="1160" height="842" fill="#ffffff"/>
+<text x="50" y="40.78" fill="#1759a2" font-family="Arial,sans-serif" font-size="17" text-anchor="start">03   /   MUUTOSDOKUMENTTI</text>
+<text x="50" y="93.56" fill="#172c46" font-family="Arial,sans-serif" font-size="34" text-anchor="start">CSV-vienti: mitä seuraava kehittäjä saa käteensä?</text>
+<text x="50" y="147.8" fill="#415771" font-family="Arial,sans-serif" font-size="20" text-anchor="start">docs/muutokset/vienti.md     /     Sama tiedosto kulkee työn mukana.</text>
+<rect x="52.5" y="181.0" width="375" height="130" rx="16" stroke="#1759a2" fill="#eaf3ff" stroke-width="2"/>
+<text x="240" y="236.82" fill="#1759a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">A   /   Määrittely</text>
+<text x="240" y="270.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">grill-me-ohan  →  to-spec-ohan</text>
+<text x="461" y="233.48" fill="#172c46" font-family="Arial,sans-serif" font-size="22" text-anchor="start">Päätös: vie kaikki 5 suodatettua riviä.</text>
+<text x="461" y="272.46" fill="#415771" font-family="Arial,sans-serif" font-size="19" text-anchor="start">Sivulla näkyy vain 2. Tehtävä T01 on valmis aloitettavaksi.</text>
+<rect x="52.5" y="373.0" width="375" height="130" rx="16" stroke="#00695b" fill="#e2f7f0" stroke-width="2"/>
+<text x="240" y="428.82" fill="#00695b" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">B   /   Toteutus</text>
+<text x="240" y="462.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">implement-ohan</text>
+<text x="461" y="425.48" fill="#172c46" font-family="Arial,sans-serif" font-size="22" text-anchor="start">T01: kysely käyttää raportin suodatusta.</text>
+<text x="461" y="464.46" fill="#415771" font-family="Arial,sans-serif" font-size="19" text-anchor="start">Testi: tulos 5/5. Seuraavaksi tarkista myös toinen sivu.</text>
+<rect x="52.5" y="565.0" width="375" height="130" rx="16" stroke="#6541a2" fill="#f2edff" stroke-width="2"/>
+<text x="240" y="620.82" fill="#6541a2" font-family="Arial,sans-serif" font-size="23" text-anchor="middle">C   /   Katselmointi</text>
+<text x="240" y="654.46" fill="#172c46" font-family="Arial,sans-serif" font-size="19" text-anchor="middle">code-review-ohan</text>
+<text x="461" y="617.48" fill="#172c46" font-family="Arial,sans-serif" font-size="22" text-anchor="start">Toiselta sivulta vientiin tulee vain 2 riviä.</text>
+<text x="461" y="656.46" fill="#415771" font-family="Arial,sans-serif" font-size="19" text-anchor="start">R01: korjaa sivutus ja toista koe kummaltakin sivulta.</text>
+<polyline points="240,318 240,366" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M247.0 353.0 L240 366 L233.0 353.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="240,510 240,558" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M247.0 545.0 L240 558 L233.0 545.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<polyline points="435,666 1088,666 1088,389 435,389" fill="none" stroke="#ad450e" stroke-width="3" stroke-linejoin="round"/>
+<path d="M448.0 396.0 L435 389 L448.0 382.0" stroke="#ad450e" fill="none" stroke-width="3"/>
+<text x="899" y="538.8" fill="#ad450e" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">Virhe → takaisin B:lle</text>
+<polyline points="240,702 240,728" fill="none" stroke="#172c46" stroke-width="3" stroke-linejoin="round"/>
+<path d="M247.0 715.0 L240 728 L233.0 715.0" stroke="#172c46" fill="none" stroke-width="3"/>
+<rect x="46" y="736" width="1068" height="88" rx="16" stroke="transparent" fill="#f1f5fa" stroke-width="2"/>
+<text x="70" y="768.12" fill="#1759a2" font-family="Arial,sans-serif" font-size="18" text-anchor="start">UUSINTATARKISTUS   /   5 RIVIÄ MOLEMMILTA SIVUILTA</text>
+<text x="70" y="803.14" fill="#172c46" font-family="Arial,sans-serif" font-size="21" text-anchor="start">finalize-ohan siirtää vientisäännön käyttöohjeeseen. Arkistointi odottaa sovittua hyväksyntää.</text>
+</svg>

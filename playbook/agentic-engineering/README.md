@@ -52,6 +52,13 @@ toteutukset ovat yksi tapa toteuttaa nämä vastuut, eivät playbookin vaatima w
 tai ainoa oikea ratkaisu. Nimet eivät takaa, että tietty harness löytää tai suorittaa
 samannimisen skillin samalla tavalla.
 
+## Käytännön syventävät esimerkit
+
+- [Yksi tapa ohjata ja orkestroida muutoksia](10-oma-tyotapa.md)
+- [Ratkaisun teknisten lähtökohtien selvittäminen](11-tekninen-kartoitus.md)
+- [Kolme kehittäjää jatkaa samaa muutosta](../../resources/agentic-engineering/examples/08-tiimityo.md)
+- [Agenttiympäristö kehityskohteena](../../resources/agentic-engineering/examples/07-agenttiymparisto.md)
+
 ## Aiempi materiaali
 
 - [AI-enabled workflow](../AI-enabled-workflow.md) tiivistää lähtöajatuksen.
