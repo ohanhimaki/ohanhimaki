@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ennusteen julkaisu · simulaatio</title>
+<style>
+body { margin: 3rem auto; padding: 0 1rem; max-width: 48rem; background: #edf4f3; color: #153739; font: 1.1rem/1.5 system-ui }
+section { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,18rem),1fr)); gap: 1rem }
+article, details { background: white; padding: 1rem; border-radius: .6rem }
+h2 { font-size: 1rem; margin: 0 0 .5rem }
+strong { font-size: 1.3rem }
+button { font: inherit; margin: .25rem 0; padding: .5rem; background: #125957; color: white; border: 0; border-radius: .3rem }
+button:disabled { background: #d3dddc; color: #526565 }
+button:enabled, summary { cursor: pointer }
+</style>
+<main>
+Ehdotus · offline-simulaatio
+<h1>Maaliskuun ennuste</h1>
+<p>Julkaistava versio v8 · 120 000 €</p>
+<section aria-live="polite">
+  <article><h2>Suunnittelija</h2><strong id="state"></strong></article>
+  <article><h2>Lukija · raportti avattu uudelleen</h2><strong id="report"></strong></article>
+</section>
+<p>
+  <button id="send">Julkaise v8</button>
+  <button id="success">Aktivoi v8</button>
+  <button id="fail">Keskeytä ajo</button>
+  <button id="reset">Palauta alkutila</button>
+</p>
+<details>
+  <summary>Taustalla</summary>
+  <p id="trace"></p>
+  Vanhassa käyttöliittymässä jo jonotus tuotti kuittauksen ”Julkaistu”.
+</details>
+</main>
+<script>
+const byId = id => document.getElementById(id);
+const steps = {
+  start: ["Luonnos", "Jono on tyhjä. Aktiivinen versio on v7."],
+  queued: ["Jonossa · ajo 42", "Palvelu vastasi 202. Ajo 42 odottaa jonossa. Aktiivinen versio on v7."],
+  done: ["Julkaistu", "Ajo 42 valmistui. Raportin lukukysely käyttää nyt versiota v8."],
+  failed: ["Virhe · ajo 42", "Ajo 42 epäonnistui ennen aktivointia. Raportti käyttää edelleen versiota v7."]
+};
+function show(step) {
+  const [label, trace] = steps[step];
+  byId("state").textContent = label;
+  byId("trace").textContent = trace;
+  byId("report").textContent = step === "done" ? "v8 · 120 000 €" : "v7 · 100 000 €";
+  byId("send").disabled = step !== "start";
+  byId("success").disabled = byId("fail").disabled = step !== "queued";
+  if (step === "start") document.querySelector("details").open = false;
+}
+byId("send").onclick = () => show("queued");
+byId("success").onclick = () => show("done");
+byId("fail").onclick = () => show("failed");
+byId("reset").onclick = () => show("start");
+show("start");
+</script>
+</html>

@@ -28,6 +28,7 @@ ensisijainen lähde pysyvät selvinä.
 - [Usean repositoryn muutos](examples/06-multirepo-change.md)
 - [Agenttiympäristö kehityskohteena](examples/07-agenttiymparisto.md)
 - [Sama muutos kolmella kehittäjällä](examples/08-tiimityo.md)
+- [Ennusteen julkaisu: reverse-spec, Example Mapping ja offline-demo](examples/09-ennusteen-julkaisu.md)
 
 Esimerkki 07 kuvaa omaa kehitystyötäni. Muut tapaukset ovat fiktiivisiä. Ne näyttävät
 päätöksenteon ja tilan hallintaa, eivät yhtä pakollista työprosessia.

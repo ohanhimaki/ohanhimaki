@@ -56,6 +56,7 @@ samannimisen skillin samalla tavalla.
 
 - [Yksi tapa ohjata ja orkestroida muutoksia](10-oma-tyotapa.md)
 - [Ratkaisun teknisten lähtökohtien selvittäminen](11-tekninen-kartoitus.md)
+- [Nykytoiminnasta esimerkkeihin ja demoon](12-nykytoiminnasta-demoon.md)
 - [Kolme kehittäjää jatkaa samaa muutosta](../../resources/agentic-engineering/examples/08-tiimityo.md)
 - [Agenttiympäristö kehityskohteena](../../resources/agentic-engineering/examples/07-agenttiymparisto.md)
 
